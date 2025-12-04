@@ -1,0 +1,69 @@
+body {
+      background: url("https://img.freepik.com/free-vector/black-red-futuristic-abstract-background_331749-855.jpg?semt=ais_hybrid&w=740&q=80");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+    .bookmark-card {
+      background: rgba(0, 0, 0, 0.8);
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .main-heading {
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: red;
+    }
+
+    .form-control {
+      border-radius: 10px;
+      padding: 12px;
+      color: #fff !important;
+      background: transparent !important;
+    }
+    .form-control::placeholder{
+      color: rgb(255, 255, 255) !important;
+    }
+
+    .btn-add {
+      border-radius: 10px;
+      /* padding: 10px 25px; */
+      font-weight: 600;
+      height: fit-content !important;
+    }
+table,th,td{
+  background-color: transparent !important;
+  border: none !important;
+}
+th,td{
+  color: #fff !important;
+}
+    table th {
+      font-weight: 600;
+      color: #555;
+    }
+
+    .btn-visit {
+      border-radius: 8px;
+      font-size: 14px;
+      border: none !important;
+    }
+    .btn-edit{
+      border: none !important;
+    }
+
+    .btn-delete {
+      border-radius: 8px;
+      font-size: 14px;
+      border: none !important;
+    } 
+    .modal-body input{
+      outline: none !important;
+      padding: 0.5rem !important;
+    }
+    #errorMsg1,#errorMsg2{
+      color: #fff !important;
+    }
